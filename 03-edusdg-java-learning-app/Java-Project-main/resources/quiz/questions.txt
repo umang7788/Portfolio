@@ -1,0 +1,36 @@
+# SDG 4 Quiz Questions
+# Format, one question per line:
+#   MCQ|prompt|option1;option2;option3;option4|correctIndex(0-based)
+#   TF|prompt||true   (or false)   -- options field is empty for True/False
+MCQ|Which Sustainable Development Goal is "Quality Education"?|SDG 1;SDG 3;SDG 4;SDG 5|2
+MCQ|What is the main aim of SDG 4?|End poverty;Ensure inclusive and equitable quality education;Clean water for all;Gender equality|1
+MCQ|By which year do the SDGs aim to be achieved?|2025;2030;2040;2050|1
+MCQ|How many Sustainable Development Goals are there in total?|8;15;17;20|2
+MCQ|Which organisation adopted the Sustainable Development Goals in 2015?|WHO;United Nations;UNICEF;World Bank|1
+MCQ|SDG 4 promotes lifelong learning opportunities for whom?|Children only;University students only;All;Teachers only|2
+MCQ|Which of these is a target of SDG 4?|Free primary and secondary education;More highways;Lower taxes;Faster internet only|0
+MCQ|"Inclusive" education means education that:|Excludes some learners;Includes learners of all abilities and backgrounds;Is only online;Costs money|1
+MCQ|Which group is especially focused on in SDG 4's equity targets?|Vulnerable and marginalised people;Only adults;Only city residents;Only men|0
+MCQ|Quality education contributes most directly to:|Reducing literacy;Empowering people to escape poverty;Increasing pollution;Slowing development|1
+MCQ|Which skill does SDG 4 emphasise for sustainable development?|Only sports;Literacy and numeracy;Only memorisation;None|1
+MCQ|A key barrier to quality education in many regions is:|Too many teachers;Lack of access and resources;Excess funding;Short holidays|1
+MCQ|SDG 4 also calls for safe and inclusive learning:|Salaries;Environments;Holidays;Uniforms|1
+MCQ|Teacher training under SDG 4 aims to:|Reduce teacher numbers;Increase the supply of qualified teachers;Replace teachers with robots;End schooling|1
+MCQ|Which is a measure of progress toward SDG 4?|Literacy rates;Number of cars;Stock prices;Rainfall|0
+TF|SDG 4 stands for Quality Education.||true
+TF|The Sustainable Development Goals were adopted in the year 2000.||false
+TF|SDG 4 only applies to developed countries.||false
+TF|Lifelong learning is part of SDG 4.||true
+TF|Gender equality in education is unrelated to SDG 4.||false
+TF|There are 17 Sustainable Development Goals.||true
+TF|SDG 4 includes a target for free primary and secondary education.||true
+
+# --- Fun & Scenario-Based Questions ---
+MCQ|If a brand new school is built on a mountain with no roads or buses, which barrier to education is this?|A dragon guarding the gate;Physical lack of access;Too much homework;Poor Wi-Fi signal|1
+TF|According to SDG 4, learning officially stops the moment you graduate from university.||false
+MCQ|What real-life "superpower" does a quality education give to individuals and communities?|The ability to fly;Invisibility;Breaking the cycle of poverty;Reading minds|2
+TF|Teaching a grandmother how to use a smartphone or computer is an example of "lifelong learning."||true
+MCQ|During the COVID-19 pandemic, how many users globally relied on e-learning platforms?|A few thousand;Around one million;Over one billion;Nobody|2
+TF|Building ramps in a school only benefits students who use wheelchairs, so it is not an important part of SDG 4.||false
+MCQ|Which of these is definitely NOT a good way to achieve Quality Education for all?|Investing in teacher training;Banning certain genders from school;Building safe classrooms;Providing free primary education|1
+MCQ|If you are playing a video game that teaches you how to code in Java, which SDG 4 concept are you participating in?|Digital and interactive learning;Child labour;Gender inequality;Infrastructure building|0
